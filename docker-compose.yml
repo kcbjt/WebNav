@@ -1,7 +1,7 @@
 version: '3.8'
 
 services:
-  static-site:
+  web-nav:
     build: .                     # 使用当前目录下的 Dockerfile 构建镜像
     container_name: static-site
     ports:
